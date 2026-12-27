@@ -1,1 +1,69 @@
-<!doctype html><meta charset="utf-8"><title>FootballGM</title><meta http-equiv="refresh" content="0; url=/footballGM/"><a href="/footballGM/">FootballGM</a>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peak Bali</title>
+<meta name="description" content="Games by Peak Bali: Peak Magic and FootballGM.">
+<meta name="theme-color" content="#0a0d14">
+<link rel="icon" href="/home/peak-magic-icon.png">
+<link rel="apple-touch-icon" href="/home/peak-magic-icon.png">
+<style>
+@font-face { font-family: Silkscreen; src: url(/home/silkscreen.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Inter; font-weight: 600; src: url(/home/inter-600.woff2) format("woff2"); font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: #0a0d14; color: #eef0f6; font: 600 16px/1.3 Inter, system-ui, sans-serif; }
+.brand { position: absolute; z-index: 1; top: calc(12px + env(safe-area-inset-top)); left: 0; right: 0; text-align: center; font-size: 17px; }
+main { flex: 1; display: flex; flex-direction: column; }
+.game { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 24px; }
+.row { display: flex; align-items: center; gap: 12px; }
+.icon { width: 52px; height: 52px; border-radius: 12px; display: block; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; color: #1b1203; background: #f5c04e; text-decoration: none; white-space: nowrap; }
+.btn:hover { background: #ffd373; }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+.magic { flex: 1 0 auto; min-height: 520px; padding-bottom: 14px; background: #0a0d14 url(/home/castle.webp) center top / max(100%, 420px) auto no-repeat; }
+.magic h2 { width: min(74%, 290px); margin-bottom: 18px; }
+.magic h2 img { display: block; width: 100%; height: auto; }
+.magic .btn { border-radius: 12px; }
+.small { padding: 13px 10px; margin-top: 4px; color: #c3cad8; font-size: 14px; text-underline-offset: 3px; }
+
+.football { padding: 0; background: linear-gradient(#0b1020, #141c3a); }
+.football .ball { width: 104px; height: 104px; margin-top: 28px; image-rendering: pixelated; }
+.football h2 { margin: 8px 0 18px; font: 400 34px/1 Silkscreen, monospace; color: #ffcc4d; text-shadow: 3px 3px 0 #6b4a00; }
+.pitch { width: 100%; display: flex; justify-content: center; padding: 34px 24px calc(26px + env(safe-area-inset-bottom)); background: linear-gradient(transparent 10px, #e8ecff 0 17px, transparent 0), repeating-linear-gradient(90deg, #238049 0 44px, #2f9a58 44px 88px); }
+.football .btn { background: #ffcc4d; color: #0b1020; box-shadow: 4px 4px 0 #0b1020; }
+.football .btn:hover { background: #ffdd85; }
+
+@media (min-width: 800px) {
+  main { flex-direction: row; }
+  .game { flex: 1 1 50%; min-height: max(100vh, 600px); padding-bottom: 7vh; }
+  .brand { font-size: 20px; top: 26px; left: 32px; text-align: left; }
+  .magic { background-size: cover; }
+  .magic h2 { width: min(66%, 380px); }
+  .football { padding-bottom: 0; }
+  .football .ball { width: min(320px, 36vh); height: auto; }
+  .football h2 { font-size: clamp(42px, 4.4vw, 64px); text-shadow: 5px 5px 0 #6b4a00; margin: 3vh 0 5vh; }
+  .pitch { align-items: flex-end; min-height: 34vh; padding-bottom: calc(7vh + 49px); background: linear-gradient(transparent 26px, #e8ecff 0 37px, transparent 0), repeating-linear-gradient(90deg, #238049 0 80px, #2f9a58 80px 160px); }
+}
+</style>
+</head>
+<body>
+<h1 class="brand">Peak Bali</h1>
+<main>
+  <section class="game magic">
+    <h2><img src="/home/peak-magic-logo.webp" alt="Peak Magic" width="900" height="507"></h2>
+    <div class="row">
+      <img class="icon" src="/home/peak-magic-icon.png" alt="" width="52" height="52">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.peakbali.peakmagic">Get it on Google Play</a>
+    </div>
+    <a class="small" href="/Peak-Magic/privacy.html">Privacy policy</a>
+  </section>
+  <section class="game football">
+    <img class="ball" src="/home/ball.png" alt="" width="104" height="104">
+    <h2>FootballGM</h2>
+    <div class="pitch"><a class="btn" href="/footballGM/">Play in browser</a></div>
+  </section>
+</main>
+</body>
+</html>
